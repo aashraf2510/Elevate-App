@@ -20,3 +20,14 @@ export interface Product {
 	favoriteId?: any;
 	isInWishlist: boolean;
 }
+
+export interface ProductsResponse {
+    message: string;
+    metadata: {
+        currentPage: number;
+        totalPages: number;
+        limit: number;
+        totalItems: number;
+    };
+    products: Product[];
+}

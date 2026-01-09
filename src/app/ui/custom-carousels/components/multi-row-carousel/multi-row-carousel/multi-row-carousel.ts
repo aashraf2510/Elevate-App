@@ -9,6 +9,7 @@ import { Product } from '../../../../../features/products/products.model';
   styleUrl: './multi-row-carousel.css',
 })
 export class MultiRowCarousel implements OnInit {
+  
   items:Product[] = [];
 
   ngOnInit(){
