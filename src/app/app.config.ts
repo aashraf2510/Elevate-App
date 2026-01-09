@@ -12,10 +12,10 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes), provideClientHydration(withEventReplay()),
     provideHttpClient(withFetch()),
     providePrimeNG({
-             theme: {
-                preset: Aura,
-                options: {
-            darkModeSelector: '.my-app-dark'
+      theme: {
+        preset: Aura,
+        options: {
+            darkModeSelector: '.dark'
         }
             }
         })
