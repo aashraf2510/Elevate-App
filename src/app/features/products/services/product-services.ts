@@ -1,12 +1,12 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { ProductsResponse } from '../products.model';
+import { ProductsResponse } from '../product.model';
 import { Observable } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',
 })
-export class ProductsServices {
+export class ProductServices {
   private readonly _apiUrl = "https://flower.elevateegy.com/api/v1";
   private readonly _productsEndpoint = "products";
   private readonly _httpClient = inject(HttpClient);
