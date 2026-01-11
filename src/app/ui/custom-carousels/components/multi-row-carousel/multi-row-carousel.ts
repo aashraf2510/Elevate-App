@@ -1,5 +1,6 @@
 import { Component, computed, effect, inject, input, PLATFORM_ID, signal } from '@angular/core';
 import { Carousel, CarouselModule, CarouselPassThrough } from 'primeng/carousel';
+import { PassThroughContext } from 'primeng/api';
 import { Product } from '../../../../features/products/product.model';
 import { ButtonModule } from 'primeng/button';
 import { isPlatformBrowser } from '@angular/common';
@@ -58,7 +59,7 @@ export class MultiRowCarousel {
     ];
   }
 
-  // ------------ Items ------------- //
+  // ------------ Items Options Computed ------------- //
 
   responsiveItemsPerRow = computed(() => {
     const width = this.screenWidth();
@@ -83,6 +84,11 @@ export class MultiRowCarousel {
   });
 
   pt = computed<CarouselPassThrough>(() => ({
+    hooks: {
+      onInit: () => {
+        console.log('Carousel Initialized');
+      },
+    },
     item: {
       class: '!grid gap-4',
       style: {
@@ -90,6 +96,17 @@ export class MultiRowCarousel {
         'grid-auto-flow': 'row',
         'grid-auto-rows': 'min-content',
       },
+    },
+    indicator: {
+      class: 'custom-indicator',
+    },
+    indicatorButton: (context: any) => {
+      return {
+        class: [
+          { '!bg-orange-500 !w-[30px] !h-[8px]': context.context.highlighted },
+          '!bg-gray-300 !w-[8px] !h-[8px]',
+        ],
+      };
     },
   }));
 
