@@ -1,7 +1,7 @@
 import { Component, computed, effect, inject, input, PLATFORM_ID, signal } from '@angular/core';
 import { Carousel, CarouselModule, CarouselPassThrough } from 'primeng/carousel';
 import { PassThroughContext } from 'primeng/api';
-import { Product } from '../../../../features/products/product.model';
+import { Product } from '../../../../../features/products/product.model';
 import { ButtonModule } from 'primeng/button';
 import { isPlatformBrowser } from '@angular/common';
 import { NgOptimizedImage } from '@angular/common';

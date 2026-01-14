@@ -1,7 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { ProductServices } from '../../services/product-services';
 import { Product } from '../../product.model';
-import { MultiRowCarousel } from '../../../../ui/custom-carousels/components/multi-row-carousel/multi-row-carousel';
+import { MultiRowCarousel } from '../../../../shared/ui/custom-carousels/components/multi-row-carousel/multi-row-carousel';
 
 @Component({
   selector: 'app-products',
